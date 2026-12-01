@@ -25,7 +25,7 @@
     "cbor-x": "^1.6.5",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "http-proxy-middleware": "^4.2.0"
+    "http-proxy-middleware": "^4.2.2"
   },
   "devDependencies": {
     "esbuild": "^0.25.9"
